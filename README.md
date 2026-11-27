@@ -2,6 +2,12 @@
 
 # MPE+ (MPE Plus)
 
+
+
+https://github.com/user-attachments/assets/9b9625a2-6896-49f5-a80c-4b65cff2629b
+
+
+
 Draw per-note pitch bends, vibrato, slide, pressure and synth controls on the notes of a Logic Pro track, and hear
 them on **any** synth: MPE synths, ordinary one-channel synths, and hardware synths.
 
