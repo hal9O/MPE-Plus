@@ -1,0 +1,16 @@
+# macOS
+.DS_Store
+
+# Xcode
+xcuserdata/
+DerivedData/
+build/
+*.xcactivitylog
+*.xcuserstate
+
+# Test projects, renders and logs (keep them out of the repo)
+*.logicx/
+*.wav
+*.aiff
+*.syx
+STUDIO_NOTES.md
